@@ -1,0 +1,17 @@
+# Zugangsdaten und API-Keys
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Editor und System
+.vscode/
+.DS_Store
