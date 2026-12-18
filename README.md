@@ -37,7 +37,7 @@ Hallo, ich bin [Dein Name]. Ich beschäftige mich mit [z. B. KI-Tools, LLM-APIs,
 - Claude, ChatGPT [weitere ergänzen]
 - Python, VS Code, Git
 
-![Jobagent Workflow] (hier kommt die Bild Datei rein)
+![Jobagent Workflow] (Workflow Jobagent.png)
 
 ## Hinweis zur Sicherheit
 
