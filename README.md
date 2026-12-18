@@ -37,6 +37,8 @@ Hallo, ich bin [Dein Name]. Ich beschäftige mich mit [z. B. KI-Tools, LLM-APIs,
 - Claude, ChatGPT [weitere ergänzen]
 - Python, VS Code, Git
 
+![Jobagent Workflow] (hier kommt die Bild Datei rein)
+
 ## Hinweis zur Sicherheit
 
 API-Keys und Zugangsdaten werden **nicht** in diesem Repository gespeichert. Sie liegen lokal in einer `.env`-Datei, die in der `.gitignore` eingetragen ist.
