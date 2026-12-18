@@ -1,0 +1,30 @@
+﻿Du:
+Suche aktuelle KI-Stellenangebote für "AI Engineer" in Erfurt im Umkreis von 50 km.
+Wichtig: Nur KI-Stellen, keine SPS- oder CNC-Stellen (keine SPS-Programmierung, PLC, CNC, Steuerungstechnik oder Inbetriebnahme).
+Mein Profil: SPS-Techniker, 30 Jahre SPS-Programmierung; Python, SQL, FastAPI, n8n gut; Git Grundlagen; Weiterbildung AI Engineer; Start Februar 2027; 50.000 EUR nur KI Jobs.
+Job-Coach:
+Ich habe Ihr Profil und die gefundenen KI-Stellenangebote in Erfurt im Umkreis von 50 km bewertet. Hier die Ergebnisse:
+
+1. AI Software Engineer and Consultant bei codecentric (Erfurt) – HOHE Passung  
+   - Ihre Kenntnisse in Python, SQL, FastAPI und AI-Weiterbildung passen sehr gut.  
+   - Softwareentwicklung und Beratung mit KI-Fokus werden erwartet.  
+   - Link: https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-310601-S
+
+2. AI-Developer - Public & Infrastructure bei PricewaterhouseCoopers GmbH WPG (Erfurt) – HOHE Passung  
+   - Gute Übereinstimmung mit Ihren KI- und Programmierkenntnissen.  
+   - Fokus auf KI-Entwicklung und moderne Technologien.  
+   - Link: https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986963929-S
+
+3. AI Solutions & Customer Success Engineer bei Deutsche Bahn AG (Erfurt) – MITTLERE Passung  
+   - KI-Weiterbildung und Programmierkenntnisse passen, aber der Fokus könnte mehr auf Kundenbetreuung liegen.  
+   - Link: https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1654591-1-S
+
+4. SAP Senior Consultant / Data & AI Engineer bei Capgemini (Erfurt) – MITTLERE Passung  
+   - KI-Weiterbildung passt, aber SAP-spezifische Kenntnisse fehlen in Ihrem Profil.  
+   - Link: https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311765-S
+
+5. Senior AI Consulting Architect bei SoftwareOne Deutschland GmbH (Erfurt, Hybrid/Remote) – MITTLERE Passung  
+   - Ihre Erfahrung passt zum Consulting-Aspekt, aber die Stelle könnte mehr Management als Entwicklung erfordern.  
+   - Link: https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3089801797375601-S
+
+Möchten Sie, dass ich Ihnen bei der Bewerbung für eine oder mehrere dieser Stellen helfe oder weitere Details zu einzelnen Angeboten gebe?
